@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="payment.js"></script>
+</head>
+<body>
+
+
+     <!-- Header section with branding and navigation -->
+ <header>
+    <div class="container">
+    <div id="branding">
+      <h1><span class="highlight">Unique </span>Finds</h1>
+    </div>
+
+
+
+      <!-- Navigation menu with links to different pages -->
+    <nav>
+    <ul>
+     <li><a href="index.html">Home</a></li>
+     <li><a href=".//Pages/About.html">About</a></li>
+     <li><a href="./Pages/Service.html">Service</a></li>
+     <li><a href="./Pages/Contact.html">Contact</a></li>
+     <li><a href="./Pages/News.html">News</a></li>
+     <li class="current"><a href="payment.html">Payment</a></li>
+    </ul>
+    </nav>
+    </div>
+ </header> 
+    <section id="payment">
+  <div class="container">
+    <h1>Secure Payment</h1>
+    <p>Pay for your favorite jewelry securely using Stripe.</p>
+
+    <form id="payment-form">
+      <input type="text" id="name" placeholder="Full Name" required>
+      <input type="email" id="email" placeholder="Email Address" required>
+      <div id="card-element"><!-- Stripe card input --></div>
+      <button id="submit" class="button_1">Pay Now</button>
+    </form>
+
+    <p id="payment-message"></p>
+  </div>
+</section>
+
+<!-- Include Stripe.js -->
+<script src="https://js.stripe.com/v3/"></script>
+<script src="./js/payment.js"></script>
+
+
+ <footer>
+    <p>Unique Finds, copyright &copy;2025</p>
+ </footer>
+</body>
+</html>
